@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 -->
 
 
-[![header](https://capsule-render.vercel.app/api?type=transparent&height=300&color=gradient&section=header&reversal=false&text=heyminsoo.dev&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Growing+beyond+code%3A+Dev+to+PM&descSize=20&descAlign=60&descAlignY=65)](https://github.com/ms214)
+[![header](https://capsule-render.vercel.app/api?type=transparent&height=100&color=gradient&section=header&reversal=false&text=heyminsoo.dev&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Growing+beyond+code%3A+Dev+to+PM&descSize=20&descAlign=60&descAlignY=86)](https://github.com/ms214)
 
 <div align="center">
 
